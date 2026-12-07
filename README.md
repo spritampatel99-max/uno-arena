@@ -1,488 +1,491 @@
-# \# 🎮 UNO ARENA
+# 🎮 UNO ARENA
 
-# 
 
-# \### PLAY TOGETHER. OUTSMART EVERYONE.
 
-# 
+### PLAY TOGETHER. OUTSMART EVERYONE.
 
-# UNO ARENA is a real-time multiplayer UNO-style card game where you can create private rooms, invite friends, play against bots and compete in exciting matches.
 
-# 
 
-# Enjoy a premium metallic card design, smooth animations, live chat, custom themes and a responsive experience across desktop and mobile.
+UNO ARENA is a real-time multiplayer UNO-style card game where you can create private rooms, invite friends, play against bots and compete in exciting matches.
 
-# 
 
-# <p align="center">
 
-# 
+Enjoy a premium metallic card design, smooth animations, live chat, custom themes and a responsive experience across desktop and mobile.
 
-# &#x20; \*\*🌐 \[PLAY UNO ARENA ONLINE](https://uno-arena-g0gj.onrender.com/)\*\*
 
-# 
 
-# &#x20; \*Play anytime. Invite your friends. Enjoy the game.\*
+<p align="center">
 
-# 
 
-# </p>
 
-# 
+ **🌐 [PLAY UNO ARENA ONLINE](https://uno-arena-g0gj.onrender.com/)**
 
-# \---
 
-# 
 
-# \## 📸 Game Preview
+ *Play anytime. Invite your friends. Enjoy the game.*
 
-# 
 
-# <p align="center">
 
-# &#x20; <img src="docs/screenshots/welcome.png" alt="UNO ARENA welcome screen" width="49%">
+</p>
 
-# &#x20; <img src="docs/screenshots/arena-desktop.png" alt="UNO ARENA game arena" width="49%">
 
-# </p>
 
-# 
+---
 
-# <p align="center">
 
-# &#x20; <img src="docs/screenshots/lobby.png" alt="Multiplayer lobby" width="32%">
 
-# &#x20; <img src="docs/screenshots/settings.png" alt="Game settings" width="32%">
+## 📸 Game Preview
 
-# &#x20; <img src="docs/screenshots/victory.png" alt="Victory dashboard" width="32%">
 
-# </p>
 
-# 
+<p align="center">
 
-# <p align="center">
+ <img src="docs/screenshots/welcome.png" alt="UNO ARENA welcome screen" width="49%">
 
-# &#x20; <img src="docs/screenshots/dashboard-4k.jpg" alt="UNO ARENA 4K dashboard" width="100%">
+ <img src="docs/screenshots/arena-desktop.png" alt="UNO ARENA game arena" width="49%">
 
-# </p>
+</p>
 
-# 
 
-# More desktop, mobile and chat screenshots are available in \[`docs/screenshots/`](docs/screenshots/).
 
-# 
+<p align="center">
 
-# \---
+ <img src="docs/screenshots/lobby.png" alt="Multiplayer lobby" width="32%">
 
-# 
+ <img src="docs/screenshots/settings.png" alt="Game settings" width="32%">
 
-# \## ✨ Features
+ <img src="docs/screenshots/victory.png" alt="Victory dashboard" width="32%">
 
-# 
+</p>
 
-# \### 🎯 Multiplayer Gameplay
 
-# \- Create private rooms with unique six-character codes.
 
-# \- Invite friends using room links or QR codes.
+<p align="center">
 
-# \- Support for up to 4 players.
+ <img src="docs/screenshots/dashboard-4k.jpg" alt="UNO ARENA 4K dashboard" width="100%">
 
-# \- Add bots and play against AI opponents.
+</p>
 
-# \- Real-time gameplay and automatic turn management.
 
-# \- Reconnection support if a player disconnects.
 
-# \- Rematches and automatic host transfer.
+More desktop, mobile and chat screenshots are available in [`docs/screenshots/`](docs/screenshots/).
 
-# 
 
-# \### 🎨 Premium Visual Experience
 
-# \- Metallic card design with polished effects.
+---
 
-# \- Classic and metallic card styles.
 
-# \- Animated cards, table lighting and visual effects.
 
-# \- Custom themes: Midnight, Emerald, Crimson and Aurora.
+## ✨ Features
 
-# \- Custom card backs and avatar frames.
 
-# \- Responsive desktop, tablet and mobile layouts.
 
-# \- 4K display scaling.
+### 🎯 Multiplayer Gameplay
 
-# 
+- Create private rooms with unique six-character codes.
 
-# \### 💬 Social Features
+- Invite friends using room links or QR codes.
 
-# \- Live room and game chat.
+- Support for up to 4 players.
 
-# \- Preset player reactions and emotes.
+- Add bots and play against AI opponents.
 
-# \- Chat notifications and unread indicators.
+- Real-time gameplay and automatic turn management.
 
-# \- Player muting and host-controlled chat settings.
+- Reconnection support if a player disconnects.
 
-# 
+- Rematches and automatic host transfer.
 
-# \### 📱 Mobile \& Personalisation
 
-# \- Installable Progressive Web App (PWA).
 
-# \- QR code invitations.
+### 🎨 Premium Visual Experience
 
-# \- Sound effects and volume controls.
+- Metallic card design with polished effects.
 
-# \- Mobile vibration support where available.
+- Classic and metallic card styles.
 
-# \- Reduced-motion accessibility option.
+- Animated cards, table lighting and visual effects.
 
-# \- Colour-blind-friendly card symbols.
+- Custom themes: Midnight, Emerald, Crimson and Aurora.
 
-# 
+- Custom card backs and avatar frames.
 
-# \---
+- Responsive desktop, tablet and mobile layouts.
 
-# 
+- 4K display scaling.
 
-# \## 🃏 How to Play
 
-# 
 
-# The objective is to get rid of all your cards and score points by winning rounds.
+### 💬 Social Features
 
-# 
+- Live room and game chat.
 
-# 1\. Create a room or join one using a room code.
+- Preset player reactions and emotes.
 
-# 2\. Wait for players or add bots.
+- Chat notifications and unread indicators.
 
-# 3\. Start the match when at least two players are ready.
+- Player muting and host-controlled chat settings.
 
-# 4\. Match the top card by colour, number or symbol.
 
-# 5\. Use special cards strategically to challenge opponents.
 
-# 6\. Call UNO when you are down to your final card.
+### 📱 Mobile & Personalisation
 
-# 7\. Win rounds and reach the target score to win the match.
+- Installable Progressive Web App (PWA).
 
-# 
+- QR code invitations.
 
-# \*\*Special cards:\*\* Skip, Reverse, Draw Two, Wild and Wild Draw Four.
+- Sound effects and volume controls.
 
-# 
+- Mobile vibration support where available.
 
-# \*\*Game options:\*\* Choose the number of players, starting cards, winning score, turn timer, stacking and jump-in rules.
+- Reduced-motion accessibility option.
 
-# 
+- Colour-blind-friendly card symbols.
 
-# The Wild Draw Four card is restricted when you hold a card matching the active colour. With two players, Reverse acts as Skip.
 
-# 
 
-# \---
+---
 
-# 
 
-# \## 🛠️ Technology Stack
 
-# 
+## 🃏 How to Play
 
-# UNO ARENA is built using a lightweight, zero-dependency architecture.
 
-# 
 
-# | Component | Technology |
+The objective is to get rid of all your cards and score points by winning rounds.
 
-# |---|---|
 
-# | Frontend | HTML, CSS, JavaScript |
 
-# | Backend | Node.js |
+1. Create a room or join one using a room code.
 
-# | Server | Native Node.js HTTP |
+2. Wait for players or add bots.
 
-# | Real-time communication | Server-Sent Events (SSE) |
+3. Start the match when at least two players are ready.
 
-# | Game logic | Custom JavaScript engine |
+4. Match the top card by colour, number or symbol.
 
-# | Testing | Node.js Test Runner |
+5. Use special cards strategically to challenge opponents.
 
-# | App installation | Progressive Web App (PWA) |
+6. Call UNO when you are down to your final card.
 
-# 
+7. Win rounds and reach the target score to win the match.
 
-# The game uses a server-authoritative architecture: the server validates player actions, manages game state and sends each player their permitted game data.
 
-# 
 
-# No external database or account system is currently required.
+**Special cards:** Skip, Reverse, Draw Two, Wild and Wild Draw Four.
 
-# 
 
-# \---
 
-# 
+**Game options:** Choose the number of players, starting cards, winning score, turn timer, stacking and jump-in rules.
 
-# \## 💻 Run Locally
 
-# 
 
-# \### Requirements
+The Wild Draw Four card is restricted when you hold a card matching the active colour. With two players, Reverse acts as Skip.
 
-# \- Node.js 20 or newer
 
-# \- Git (optional)
 
-# 
+---
 
-# \### Installation
 
-# 
 
-# Clone the repository:
+## 🛠️ Technology Stack
 
-# 
 
-# ```bash
 
-# git clone https://github.com/spritampatel99-max/uno-arena.git
+UNO ARENA is built using a lightweight, zero-dependency architecture.
 
-# ```
 
-# 
 
-# Open the project directory:
+| Component | Technology |
 
-# 
+|---|---|
 
-# ```bash
+| Frontend | HTML, CSS, JavaScript |
 
-# cd uno-arena
+| Backend | Node.js |
 
-# ```
+| Server | Native Node.js HTTP |
 
-# 
+| Real-time communication | Server-Sent Events (SSE) |
 
-# Start the server:
+| Game logic | Custom JavaScript engine |
 
-# 
+| Testing | Node.js Test Runner |
 
-# ```bash
+| App installation | Progressive Web App (PWA) |
 
-# npm start
 
-# ```
 
-# 
+The game uses a server-authoritative architecture: the server validates player actions, manages game state and sends each player their permitted game data.
 
-# Open the game in your browser:
 
-# 
 
-# ```text
+No external database or account system is currently required.
 
-# http://localhost:3000
 
-# ```
 
-# 
+---
 
-# Open the same local address in multiple browser windows to test multiplayer gameplay.
 
-# 
 
-# \---
+## 💻 Run Locally
 
-# 
 
-# \## 🧪 Testing
 
-# 
+### Requirements
 
-# The project includes automated tests for gameplay, rooms, reactions, QR codes, sounds and server behaviour.
+- Node.js 20 or newer
 
-# 
+- Git (optional)
 
-# Run the test suite:
 
-# 
 
-# ```bash
+### Installation
 
-# npm test
 
-# ```
 
-# 
+Clone the repository:
 
-# Check JavaScript syntax and imports:
 
-# 
 
-# ```bash
+```bash
 
-# npm run check
+git clone https://github.com/spritampatel99-max/uno-arena.git
 
-# ```
+```
 
-# 
 
-# Run the multiplayer server simulation:
 
-# 
+Open the project directory:
 
-# ```bash
 
-# npm run simulate
 
-# ```
+```bash
 
-# 
+cd uno-arena
 
-# \---
+```
 
-# 
 
-# \## 🚀 Deployment
 
-# 
+Start the server:
 
-# UNO ARENA is deployed on \*\*Render\*\*.
 
-# 
 
-# \*\*Live Website:\*\* https://uno-arena-g0gj.onrender.com/
+```bash
 
-# 
+npm start
 
-# The application requires a continuously running Node.js server because multiplayer rooms and real-time connections are maintained in server memory.
+```
 
-# 
 
-# Supported hosting options include Render, Railway, Fly.io and VPS hosting.
 
-# 
+Open the game in your browser:
 
-# For the current architecture:
 
-# \- Run only one server instance.
 
-# \- Configure `TRUST\_PROXY=1` when running behind a trusted reverse proxy.
+```text
 
-# \- The hosting provider supplies the `PORT` environment variable.
+http://localhost:3000
 
-# \- Server restarts close active rooms because room data is stored in memory.
+```
 
-# 
 
-# \---
 
-# 
+Open the same local address in multiple browser windows to test multiplayer gameplay.
 
-# \## 📁 Project Structure
 
-# 
 
-# ```text
+---
 
-# uno-arena/
 
-# │
 
-# ├── design-reference/    Original design references
+## 🧪 Testing
 
-# ├── docs/
 
-# │   └── screenshots/     Game screenshots
 
-# │
+The project includes automated tests for gameplay, rooms, reactions, QR codes, sounds and server behaviour.
 
-# ├── public/
 
-# │   ├── css/             Stylesheets and themes
 
-# │   ├── js/              Frontend JavaScript
+Run the test suite:
 
-# │   ├── icons/           App icons
 
-# │   ├── index.html
 
-# │   ├── manifest.webmanifest
+```bash
 
-# │   └── sw.js
+npm test
 
-# │
+```
 
-# ├── server/
 
-# │   ├── engine.js        Game rules and logic
 
-# │   ├── rooms.js         Multiplayer room management
+Check JavaScript syntax and imports:
 
-# │   └── index.js         HTTP server and API
 
-# │
 
-# ├── tests/               Automated tests
+```bash
 
-# ├── package.json
+npm run check
 
-# └── README.md
+```
 
-# ```
 
-# 
 
-# \---
+Run the multiplayer server simulation:
 
-# 
 
-# \## ⚠️ Current Limitations
 
-# 
+```bash
 
-# \- Rooms and player sessions are stored in memory.
+npm run simulate
 
-# \- Restarting the server ends active games.
+```
 
-# \- No user accounts or persistent leaderboards.
 
-# \- Only one server instance is supported by the current architecture.
 
-# \- Online gameplay requires an active internet connection.
+---
 
-# 
 
-# \---
 
-# 
+## 🚀 Deployment
 
-# \## 🎮 Start Playing!
 
-# 
 
-# Gather your friends, create a room and see who can outsmart everyone.
+UNO ARENA is deployed on **Render**.
 
-# 
 
-# <p align="center">
 
-# 
+**Live Website:** https://uno-arena-g0gj.onrender.com/
 
-# &#x20; \*\*\[▶ PLAY UNO ARENA](https://uno-arena-g0gj.onrender.com/)\*\*
 
-# 
 
-# &#x20; Built with creativity, JavaScript and a love for multiplayer games.
+The application requires a continuously running Node.js server because multiplayer rooms and real-time connections are maintained in server memory.
 
-# 
 
-# </p>
 
+Supported hosting options include Render, Railway, Fly.io and VPS hosting.
 
 
+
+For the current architecture:
+
+- Run only one server instance.
+
+- Configure `TRUST_PROXY=1` when running behind a trusted reverse proxy.
+
+- The hosting provider supplies the `PORT` environment variable.
+
+- Server restarts close active rooms because room data is stored in memory.
+
+
+
+---
+
+
+
+## 📁 Project Structure
+
+
+
+```text
+
+uno-arena/
+
+│
+
+├── design-reference/    Original design references
+
+├── docs/
+
+│   └── screenshots/     Game screenshots
+
+│
+
+├── public/
+
+│   ├── css/             Stylesheets and themes
+
+│   ├── js/              Frontend JavaScript
+
+│   ├── icons/           App icons
+
+│   ├── index.html
+
+│   ├── manifest.webmanifest
+
+│   └── sw.js
+
+│
+
+├── server/
+
+│   ├── engine.js        Game rules and logic
+
+│   ├── rooms.js         Multiplayer room management
+
+│   └── index.js         HTTP server and API
+
+│
+
+├── tests/               Automated tests
+
+├── package.json
+
+└── README.md
+
+```
+
+
+
+---
+
+
+
+## ⚠️ Current Limitations
+
+
+
+- Rooms and player sessions are stored in memory.
+
+- Restarting the server ends active games.
+
+- No user accounts or persistent leaderboards.
+
+- Only one server instance is supported by the current architecture.
+
+- Online gameplay requires an active internet connection.
+
+
+
+---
+
+
+
+## 🎮 Start Playing!
+
+
+
+Gather your friends, create a room and see who can outsmart everyone.
+
+
+
+<p align="center">
+
+
+
+ **[▶ PLAY UNO ARENA](https://uno-arena-g0gj.onrender.com/)**
+
+
+
+ Built with creativity, JavaScript and a love for multiplayer games.
+
+
+
+</p>
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).
