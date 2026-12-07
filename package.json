@@ -1,9 +1,9 @@
 {
   "name": "uno-arena",
   "version": "1.0.0",
-  "description": "UNO ARENA — a premium real-time multiplayer UNO card game. Zero-dependency Node server + vanilla ES-module client.",
+  "description": "UNO ARENA â€” a premium real-time multiplayer UNO card game. Zero-dependency Node server + vanilla ES-module client.",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "main": "server/index.js",
   "engines": {
     "node": ">=20"
